@@ -15,7 +15,7 @@ a{color:#14532d}
 .btn{display:inline-block;background:#d9b85f;color:#23300d;text-decoration:none;font-weight:800;padding:13px 18px;border-radius:9px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease,filter .15s ease}
 .btn:hover{filter:brightness(.98);transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
-.quicknav{background:#fff;border-bottom:1px solid #dfe7df;position:sticky;top:0;z-index:10;box-shadow:0 4px 12px rgba(11,61,46,.04)}
+.quicknav{background:#fff;border-bottom:1px solid #dfe7df;box-shadow:0 4px 12px rgba(11,61,46,.04)}
 .navlinks{display:flex;gap:6px 16px;flex-wrap:wrap;justify-content:center;padding-top:12px;padding-bottom:12px}
 .navlinks a{text-decoration:none;color:#1d3a30;font-weight:800;font-size:14px;padding:6px 4px}
 .content-page{padding-top:28px;padding-bottom:12px}
@@ -33,9 +33,18 @@ section.panel li{margin-bottom:6px}
 footer{background:#06231a;color:#dcebe2;margin-top:36px;padding:34px 0}
 footer a{color:#dfc274}
 footer p{margin:4px 0;text-align:center}
+.topbar{position:sticky;top:0;z-index:30;background:#06231a;color:#dcebe2;border-bottom:1px solid rgba(255,255,255,.14)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.topbar-name{font-weight:800;font-size:14px;color:#fff;white-space:nowrap}
+.topbar-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.topbar-actions a{color:#dcebe2;text-decoration:none;font-weight:800;font-size:13px;padding:7px 10px;border:1px solid rgba(255,255,255,.35);border-radius:8px;white-space:nowrap}
+.topbar-actions a.primary{background:#d9b85f;color:#23300d;border-color:transparent}
+.hero-note{font-size:14px;color:#cfe3d6;max-width:640px;margin:16px auto 0;text-align:center}
 @media(max-width:760px){
   .hero{padding:46px 0 42px}
   .hero h1{font-size:32px}
   .subhero h1{font-size:28px}
   .lead{font-size:17px}
+.topbar-inner{justify-content:center}
+.topbar-actions a{font-size:12px;padding:6px 8px}
 }
